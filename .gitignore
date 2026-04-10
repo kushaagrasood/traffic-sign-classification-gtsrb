@@ -1,0 +1,90 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.pyc.*
+*.py,cover
+
+# Virtual Environment
+
+venv/
+.env/
+.env.*
+
+# =========================
+
+# Jupyter Notebook
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# Dataset (IMPORTANT)
+
+# =========================
+
+Datasets/
+
+# =========================
+
+# Project-specific folders
+
+# =========================
+
+presentation/
+
+
+
+# =========================
+
+# Model files (optional - ignore large ones)
+
+# =========================
+
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.ckpt
+
+# =========================
+
+# Logs & temp files
+
+# =========================
+
+*.log
+*.tmp
+
+# =========================
+
+# OS files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# VS Code
+
+# =========================
+
+.vscode/
+
+# =========================
+
+# Misc
+
+# =========================
+
+*.zip
+*.tar.gz
